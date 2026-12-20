@@ -1,0 +1,2 @@
+# 2026-12-04T00:25:58 | Normalize Meša Selimović spelling in RO and EN
+cd "/e/Carte/BB/17 - Site Leadership" && grep -l "Mesa Selimovi" Principal/ro/*.html Principal/en/*.html | while read f; do d=$( [[ $f == *"/ro/"* ]] && echo backup_ro_inainte_de_corectura || echo backup_en_inainte_de_corectura ); [ -f "$d/$(basename $f)" ] || cp -p "$f" "$d/"; sed -i 's/Mesa Selimovici\b/Meša Selimović/g; s/Mesa Selimovic\b/Meša Selimović/g' "$f"; echo "$f"; done

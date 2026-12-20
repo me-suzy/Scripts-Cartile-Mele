@@ -1,0 +1,2 @@
+# 2026-12-04T00:23:27 | Fix Robur century in EN; log date gap issue
+cd "/e/Carte/BB/17 - Site Leadership"; f=Principal/en/quo-vadis.html; grep -o ".\{0,40\}18th century.\{0,20\}" $f; [ -f backup_en_inainte_de_corectura/quo-vadis.html ] || cp -p $f backup_en_inainte_de_corectura/; sed -i 's/late 18th century/late 19th century/' $f; grep -c "late 19th century" $f; echo "- FAPTE: renuntare-dincolo-de-creatie: scrisori 28 dec 1931 si 27 ian 1932 'numai patru luni' (e o luna)" >> alte/corectura_pipeline/de_verificat.md

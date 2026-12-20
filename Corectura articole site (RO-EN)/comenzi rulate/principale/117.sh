@@ -1,0 +1,2 @@
+# 2026-12-04T00:27:26 | Fix centru phrase; locate other snippets
+cd "/e/Carte/BB/17 - Site Leadership/alte/corectura_pipeline" && python ro_fix.py cercul-care-inchide-toate-sensurile.html "de la centru sau la periferie" "de la centru la periferie"; cd ../../Principal/ro; grep -l "valorii de înșiși" *.html | head; grep -o ".\{200\}valorii de înșiși.\{100\}" $(grep -l "valorii de înșiși" *.html | head -1); grep -o ".\{150\}dublate de.\{120\}" principiul-deja-vu*.html

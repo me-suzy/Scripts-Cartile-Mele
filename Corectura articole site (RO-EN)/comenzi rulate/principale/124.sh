@@ -1,0 +1,2 @@
+# 2026-12-04T00:28:46 | Fix Proletkult typo in RO montage page
+cd "/e/Carte/BB/17 - Site Leadership/Principal/ro" && f=supletea-deosebita-a-constructiei-de-montaj.html; cp -n "$f" "/e/Carte/BB/17 - Site Leadership/backup_ro_inainte_de_corectura/$f"; grep -c "Prolekult" "$f"; sed -i 's/Prolekult/Proletkult/g' "$f"; grep -c "Proletkult" "$f"; echo "$f | Prolekult -> Proletkult (all)" >> "../../alte/corectura_pipeline/ro_fixes.log"

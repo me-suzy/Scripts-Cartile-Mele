@@ -1,0 +1,2 @@
+# 2026-11-25T09:01:01 | Inspect skipped fix in qui-spectat-non-regit
+cd "/c/Users/necul/AppData/Local/Temp/claude/571f1e1e614cb40e/af976ad3-0c56-414d-a9e1-130b568ce10c/scratchpad/corr" && cat corrections/batch_053/qui-spectat-non-regit.html.json; echo; grep -n "Walk straight" "/e/Carte/BB/17 - Site Leadership/Principal/en/qui-spectat-non-regit.html"; ls -la --time-style=full-iso "/e/Carte/BB/17 - Site Leadership/Principal/en/qui-spectat-non-regit.html"

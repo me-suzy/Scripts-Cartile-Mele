@@ -1,0 +1,2 @@
+# 2026-11-25T20:15:23 | Fix "ce ce" → "de ce" in RO; log truncated heading
+cd "/c/Users/necul/AppData/Local/Temp/claude/571f1e1e614cb40e/af976ad3-0c56-414d-a9e1-130b568ce10c/scratchpad/corr" && python ro_fix.py ochii-mei-vad-lucruri-pe-care-tu-nu-le-vezi.html "mă întreb ce ce sunt singurul" "mă întreb de ce sunt singurul"; echo "- adaosuri-IV.html (RO): heading text_obisnuit2 taiat la '...proiectii subiective a' - autorul trebuie sa completeze" >> de_verificat.md

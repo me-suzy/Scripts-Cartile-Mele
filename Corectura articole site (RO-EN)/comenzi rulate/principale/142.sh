@@ -1,0 +1,2 @@
+# 2026-12-04T05:22:36 | Add exclamation rule to agent instructions
+cd "/e/Carte/BB/17 - Site Leadership/alte/corectura_pipeline" && for f in INSTRUCTIONS.md INSTRUCTIONS_RO.md; do printf '\n## Exclamation mark (author rule)\nAlways a plain space before "!" in RO and EN text ("copii !", "Leadership !"), so the mark is not read as a letter i/l/I. Never remove it; add it if missing. `python excl_space.py --fix` enforces it.\n' >> $f; done; echo ok

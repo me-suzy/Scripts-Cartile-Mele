@@ -1,0 +1,2 @@
+# 2026-12-02T21:18:55 | Fix Brâncuși in EN; extract remaining articles into new batches
+cd "/e/Carte/BB/17 - Site Leadership"; f=Principal/en/the-power-of-the-leader.html; cp -p $f backup_en_inainte_de_corectura/; sed -i 's/the painter Constantin Br&acirc;ncu/the sculptor Constantin Br\&acirc;ncu/g' $f; grep -c "sculptor Constantin" $f; cd alte/corectura_pipeline && python extract.py "the-sight-of-an-old-man-seeking-its-revelation.html" R

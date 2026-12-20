@@ -1,0 +1,2 @@
+# 2026-11-25T20:12:03 | Add memory index entry
+M="/c/Users/necul/.claude/projects/E--Carte-BB-17---Site-Leadership-alte-Ionel-Balauta-Aryeht-Task-1---Traduce-tot-site-ul-Doar-Google-Web-Andreea-Meditatii-2023-Schimba-numerele-HTML-categorii-in-Principal-2022/memory/MEMORY.md"; echo "- [EN correction follows RO, fix RO typos too](en-correction-follows-ro-and-fixes-ro-typos.md) — use RO pair for meaning; fix RO errors as well" >> "$M"; tail -2 "$M"

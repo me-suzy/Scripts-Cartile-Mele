@@ -1,0 +1,3 @@
+D={
+"E3": '''<p class="text_obisnuit">All day I watched him work and understood that the master was by no means fighting against the wear of matter, but against oblivion. In a world that replaces everything at dizzying speed, that throws away today what it bought yesterday, his slow hands were a form of silent resistance. Not a noisy resistance, not a protest, but a gentle stubbornness in not letting what others had already considered lost be lost. The time invested in saving an old object grows in direct proportion to the haste with which society decides to throw it away and replace it.</p>''',
+}

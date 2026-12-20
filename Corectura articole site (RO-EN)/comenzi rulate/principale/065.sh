@@ -1,0 +1,3 @@
+# 2026-11-26T11:32:45 | Check Silvestri name spellings in RO/EN
+cd "/e/Carte/BB/17 - Site Leadership/Principal"; grep -o "Mariana Br[^<,.]\{0,30\}\|Silvia Mariana[^<,.]\{0,20\}" en/i-left-behind-me-a-shadow-II.html | sort | uniq -c; r=$(python -c "
+import json;print([p['ro'] for p in json.load(open(r'C:\Users\necul\AppData\Local\Temp\claude\571f1e1e614cb40e\af976ad3-0c56-414d-a9e1-130b568ce10c\scratchpad\corr\pairs.json',encoding='utf-8')) if p['en']=='i-left-behind-me-a-shadow-II.html'][0])"); echo $r; grep -o "Mariana Br[^<,.]\{0,30\}" ro/$r | sort | uniq -c; grep -lo "Silveștri" ro/*.html en/*.html | head

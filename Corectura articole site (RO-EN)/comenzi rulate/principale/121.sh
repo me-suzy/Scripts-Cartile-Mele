@@ -1,0 +1,2 @@
+# 2026-12-04T00:27:48 | Fix matching EN sentence
+cd "/e/Carte/BB/17 - Site Leadership/Principal/en" && f=the-director-of-scientific-production.html; cp -n "$f" "/e/Carte/BB/17 - Site Leadership/backup_en_inainte_de_corectura/$f"; sed -i 's/but we must nevertheless note here, instinctively, above all their desire/but we must nevertheless note here: not so much their instinctive curiosity, but above all their desire/' "$f" && grep -c "not so much their instinctive curiosity" "$f"

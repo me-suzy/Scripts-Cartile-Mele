@@ -1,0 +1,75 @@
+# Passages earlier left "ambiguous" — resolve them (RO file in Principal/ro; EN pair via flag link)
+Format: RO file (or keyword) — snippet — note
+
+- divano — "de a-l învesti cu eternal" — eternul?; also "străfulgerării sângerii"
+- divinitas-ultra-arbitrium — "arbitrul uman" — arbitriul
+- vederea-clara-asculta-numai-de-ochii-care-stiu-sa-vada R9 — "- O e un vis"
+- increderea-intr-un-capat-uitat-de-lume R2 — "în ceea ce fugar numim moarte" — vulgar
+- confruntarea-titanilor R14 — "Modul meu de a accepta viața" (questions addressed to "tu") — tău
+- consideratii-despre-dimensiunea-cheie-a-leadershipului R8 — "efectele reinventării sale" — tale?
+- privirea-profunda-descopera-maretia-in-simplitate R1 — "ținerea lui fiind adesea zdruncinată"
+- dead-or-alive — "realității cazuale" — cauzale
+- adaosuri R10 — "simularea unor abilități" — stimularea?
+- expresia-artistica — "exagerând sau alternând semnificațiile" — alterând
+- un-pas-urias-spre-orizonturi-inguste R8 — "adevăratul să nu capete prea mare greutate" — adevărul
+- un-graunte-de-nisip-in-nesfarsitul-desert-al-lumilor R21 — "convingerile deținute ulterior" — anterior?
+- o-inima-inghetata-risipita-in-neant R17 — "reușești să te interpui între lecția…"; R12 "propria lor esență"; R16 "noi alte ținte"
+- a-kind-of-magic R13 — "o piatră grea de o încercare a științei"
+- fii-vederea-intr-o-lume-oarba — "ei vor păstra întotdeauna umbră"
+- dincolo-de-negura-alchimiei — "te poate ridica în fața științei"; "un plus-valoare"
+- dincolo-de-ceea-ce-poate-fi-vazut — Drouot quote "două părți asimetrice" vs "exact mijlocul"
+- visele — "celor ce nu se cuvântă"
+- oglinda-leadershipului — "ceea ce te reprezinți"
+- statuia-care-nu-prinde-viata R7 — "El filmează într-un domn onorabil"
+- stigmatul-celor-sortiti-pieirii-II R10/R16 — "în mod reperativ" — repetitiv
+- captiv-intre-datorie-si-dumnezeu — "etapă de exploatare" — explorare?; scanteia-dintre-polii-contrastului R10 "exploatare"
+- puterea-de-vraja-a-magicianului R15 — "competența agresivă" — competiția
+- arta-intre-esenta-si-creatie R11 — "Nu poți reușesc performanța asta !"
+- aforisme-si-pareri-bine-slefuite-III R92 — "Universul este un plin al științei"; aforisme-II R123 "Liderul cel mai câștigat"
+- chemare-la-lumea-nestiuta-a-stiintei — "lucrurile neștiutoare"
+- negrul-devoreaza-tot-ce-e-colorat — "impresia inițiată/inițială" (check)
+- doar-ochii-tai-stiu-sa-ma-descifreze — "Privind pisoiul cum își caută noi repede de joacă"
+- pictura-trebuie-vazuta-printr-o-singura-fereastra R12 — "o parte din tine vrea să facă creadă un lucru"
+- oscilatii-in-necunoscut R13 — "ceea ce ești pregătit să renunți"
+- si-acum-spune-mi-adio — "exprimate prin următoarea recurentă" — recurență
+- un-memento-al-omului-destinat-lui-insusi R13 — "experiențe pe care a trăit-o prin natura ta"
+- un-nou-look-pentru-o-noua-viata R25 — "toți vor fi câștigați"
+- un-loc-in-care-spatiul-nu-exista R17 — "Ci nefiind un copist"
+- un-dar-nepretuit-din-partea-naturii R8/R9
+- o-pictura-nu-poate-niciodata-sa-arate-aidoma… R6 "baza liniilor vizuale c atât de mare"; R7 "locurile și umbrele" (luminile?)
+- eu-nu-sunt-pentru-finit-sunt-pentru-infinit — "nu cunosc deloc sau măcar armonia"
+- am-crescut-si-m-am-inaltat-ca-om-invatat — "a dat celebritatea pe traiul simplu"; "empatetic"
+- eu-te-am-creat-in-imaginea-propriei-mele-claritati — "absoluitatea"
+- ma-voi-recunoaste-cand-voi-fi-acelasi — "s-a accelerat la accelerație"
+- nu-pot-spune-o-minciuna — "nivel mai superior"
+- prapastia-lui-boris-eltin — "de a te trece în fruntea oamenilor"
+- caracterul-favorizeaza-succesul — "bine reglate de sistemul lor de îi determină"
+- brand-leadership — "nu o putem deduce pur și simplu și formulele…"
+- tremurul-sufletului R13 — sentence fragment without main verb
+- dumneavoastra-sunteti-frumoasa-si-desteapta R14 "drămălui"; R6 "o sigură dispărută"
+- calator-in-timp-si-spatiu R9 — "nici a tot cuprinzător care te identifice"
+- incearca-sa-vezi-leadershipul-astfel R18 — "asimilat suficiente"
+- cine-citeste-dincolo-de-cuvinte R1 — "propria ta existență" vs "propria sa"
+- leadershipul-de-doi-bani R16 — "capabil"
+- cu-prea-putin-au-ajuns-departe R4 — garbled phrase
+- suveranitatea-launtricului R1 "e câtuși de puțin necesar"; R12 "propulsor mai puțin dinamic și capabil"
+- de-unde-vine-acest-sentiment R11 — "mintea-mi contenește" — conține
+- unde-esti R18 — "devine aproape perceptibilă" — imperceptibilă?
+- ultima-suta-de-metri / alte: "aplicabile numai în orice situații" (the-unseen-power-of-a-condemned-man RO R13)
+- tema-fatalitatii… — check "al Nataliei" fix is right
+- imperiul-sufletului R6 — "Inimă te înalță, inimă te coboară" — Inima
+- tronati-in-chip-de-isus… R1 — "Torțe cu frișcă" — Torte
+- dorinta-de-autodepasire R5 — "Aș fi surprinsă" (male author voice?)
+- o-regasire — "Eu Însămi" spoken by the rose (male narrator?)
+- in-apararea-acuzatului R11; in-adancul-prapastiilor R12; in-numele-trandafirului R4 "e aproape imposibil de redat sentimentului"
+- structura-intim-emotionala R9 — "identificări acțiunii cu sentimentul"
+- intrebari-despre-leadership R51 "se datorează funcție de"; R18 "înzestrare al viitorilor"; R98
+- sa-ne-amintim… R3, R11 "ochii care nicidecum nu poartă vestă"
+- viata-de-dincolo-de-experienta-vietii R14, R7
+- les-valses-de-vienne R23 "aspirațiile de înalt"
+- lex-magna-operis R1 "ars în schivnicii haine"
+- ochii-cauta-cu-infrigurare… "izbăvește-ncet" (or "izbește-ncet")
+- experienta-tainei-divine "nu s-a stins odată"; expresivitatea-montajului "imaginea alternată"
+- prima-lege-a-stiintei-in-plan-spiritual "Sunt nevoit să trăiesc" / "Simt nevoia"
+- creatia-mentala… "singur punct"
+- harta-leadershipului "sigur însoțit"

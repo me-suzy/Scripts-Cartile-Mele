@@ -1,0 +1,33 @@
+SCRIPTURILE FOLOSITE LA CORECTURA ARTICOLELOR DE PE SITE (RO + EN)
+(Principal\ro si Principal\en, doar textul dintre <!-- SASA-1 --> si <!-- SASA-2 -->)
+
+SCRIPTURI (versiunea finala)
+pair.py        caile catre fisiere si functiile comune; gaseste perechea RO-EN dupa FLAGS
+extract.py     imparte articolele EN + RO in loturi (batches\R001...)
+extract_ro.py  imparte articolele RO in loturi (batches\O001...)
+show.py        afiseaza un articol dintr-un lot, paragraf cu paragraf (RO + EN)
+show_ro.py     la fel, doar RO
+apply.py       aplica in paginile EN corecturile din corrections\<lot>
+ro_fix.py      aplica o corectura in paginile RO si o noteaza in ro_fixes.log
+tagcheck.py    potriveste <p class> din EN cu RO (pagini cu acelasi numar de paragrafe); --fix aplica
+tagalign.py    la fel, pentru paginile cu numar diferit de paragrafe; --fix aplica
+excl_space.py  pune spatiu simplu inainte de "!" in RO si EN; --fix aplica
+Fara --fix, ultimele trei doar arata ce ar schimba.
+
+INSTRUCTIUNI SI LISTE
+INSTRUCTIONS.md, INSTRUCTIONS_RO.md   regulile de corectura date agentilor
+de_verificat.md                       verificarile ramase
+ambigue.md                            pasajele neclare (rezolvate)
+ro_fixes.log, en_fapte.log            corecturile facute, vechi -> nou
+revert_spaces.json, tag_unequal_diffs.json, tagcheck_unequal.json   liste de lucru
+
+FOLDERE
+batches\                     textele extrase, pe loturi
+corrections\                 corecturile aplicate, pe loturi (R, O, AMBIG)
+corrections (loturi vechi)\  corecturile din primele loturi, recuperate din istoricul conversatiilor
+versiuni intermediare\       variante mai vechi ale scripturilor si scripturi ajutatoare ale agentilor
+comenzi rulate\              comenzile rulate (.sh = Git Bash): principale\ in ordine, agenti\ un fisier pe agent;
+                             sunt istoric, nu trebuie rulate din nou
+
+Necesar: Windows, Python 3 (fara pachete suplimentare).
+Daca muti site-ul, schimba caile din pair.py (EN, RO, BACKUP_EN, BACKUP_RO).

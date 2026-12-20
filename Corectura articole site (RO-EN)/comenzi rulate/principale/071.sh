@@ -1,0 +1,2 @@
+# 2026-12-02T21:17:43 | Check backups and old scratchpad existence
+ls -d "/e/Carte/BB/17 - Site Leadership/"backup* ; ls "/e/Carte/BB/17 - Site Leadership/backup_en_inainte_de_corectura" | wc -l; ls "/e/Carte/BB/17 - Site Leadership/backup_ro_inainte_de_corectura" | wc -l; ls "/c/Users/necul/AppData/Local/Temp/claude/571f1e1e614cb40e/" | head; ls "/e/Carte/BB/17 - Site Leadership/backup_en_inainte_de_corectura/the-secret-workshop-of-leadership.html"

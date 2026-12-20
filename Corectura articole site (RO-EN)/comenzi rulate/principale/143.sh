@@ -1,0 +1,2 @@
+# 2026-12-04T05:22:45 | Index the new memory
+cd "C:/Users/necul/.claude/projects/E--Carte-BB-17---Site-Leadership-alte-Ionel-Balauta-Aryeht-Task-1---Traduce-tot-site-ul-Doar-Google-Web-Andreea-Meditatii-2023-Schimba-numerele-HTML-categorii-in-Principal-2022/memory" && echo '- [Space before "!"](space-before-exclamation.md) — always plain space before ! in RO+EN; never strip; excl_space.py enforces' >> MEMORY.md && tail -2 MEMORY.md

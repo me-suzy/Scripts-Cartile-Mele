@@ -1,0 +1,2 @@
+# 2026-12-03T07:02:05 | Log skipped quotes with errors for final pass
+echo "- citate sarite cu erori: turn-towards-me... E14 (Fowles 'By no means are they necessary fictions'), under-suspicion E1 ('I could couldn't'), two-lives-and-death-in-god-s-notice E1-E4 (Dumas, PD -> retradus), they-loved-each-other... E1-E4 (Hugo PD), they-stop-where-they-want-to-stop E1-E5 (Dumas PD)" >> "/e/Carte/BB/17 - Site Leadership/alte/corectura_pipeline/de_verificat.md"

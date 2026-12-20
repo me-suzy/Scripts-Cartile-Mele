@@ -1,0 +1,2 @@
+# 2026-12-04T00:26:30 | Apply missing-word fix; log name checks
+cd "/e/Carte/BB/17 - Site Leadership/alte/corectura_pipeline" && grep -o "speranțe viitoare ce s-ar obține" "/e/Carte/BB/17 - Site Leadership/Principal/ro/crearea-unei-arte-revolutionare-fara-compromisuri.html" && python ro_fix.py crearea-unei-arte-revolutionare-fara-compromisuri.html "speranțe viitoare ce s-ar obține" "speranțe viitoare prin care s-ar obține"; echo "- FAPTE: continutul-leadershipului 'Printul de Episuoy' (Espinoy?); formula-de-continuitate 'Ioan Romosan' (Petru Romosan?)" >> de_verificat.md

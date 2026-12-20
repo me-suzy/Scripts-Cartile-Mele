@@ -1,0 +1,2 @@
+# 2026-11-21T02:10:59 | Make tag check also report missing links
+cd "/c/Users/necul/AppData/Local/Temp/claude/571f1e1e614cb40e/af976ad3-0c56-414d-a9e1-130b568ce10c/scratchpad/corr" && sed -i 's/def inner(p): return \[re.sub(r"\\s+", " ", x) for x in re.findall(r"<(?:span|em|strong|b|i)\\b\[^>\]\*>", p)\]/def inner(p): return [re.sub(r"\\s+", " ", re.sub(r"<a\\b[^>]*>", "<a>", x)) for x in re.findall(r"<(?:span|em|strong|b|i|a)\\b[^>]*>", p)]/' tagcheck.py && grep -n "def inner" tagcheck.py

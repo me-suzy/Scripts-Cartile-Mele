@@ -1,0 +1,2 @@
+# 2026-11-25T20:11:45 | Check work folder and valuri/văluri in RO vs EN
+C="/c/Users/necul/AppData/Local/Temp/claude/571f1e1e614cb40e/af976ad3-0c56-414d-a9e1-130b568ce10c/scratchpad/corr"; ls "$C" | head; cat "$C/de_verificat.md" | wc -l; cd "/e/Carte/BB/17 - Site Leadership/Principal"; grep -o "[^.]\{0,80\}val\(uri\|urile\)[^.]\{0,60\}" ro/frumoasa-necunoscuta-isi-ascunde-tainele-sub-sapte-valuri.html | head; echo ---; grep -o "[^.]\{0,60\}\(veils\|waves\|waives\)[^.]\{0,40\}" en/the-beautiful-unknown-woman-hides-her-secrets-under-seven-waves.html | head

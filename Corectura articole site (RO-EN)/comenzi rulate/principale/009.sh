@@ -1,0 +1,2 @@
+# 2026-11-20T22:11:53 | Apply pilot corrections and verify only paragraphs changed
+cd "/c/Users/necul/AppData/Local/Temp/claude/571f1e1e614cb40e/af976ad3-0c56-414d-a9e1-130b568ce10c/scratchpad/corr" && python apply.py batch_095.json && cd "/e/Carte/BB/17 - Site Leadership" && diff <(cat backup_en_inainte_de_corectura/the-master-of-the-world.html) Principal/en/the-master-of-the-world.html | grep -c "^[<>]"; diff backup_en_inainte_de_corectura/the-master-of-the-world.html Principal/en/the-master-of-the-world.html | grep -v "text_obisnuit" | head

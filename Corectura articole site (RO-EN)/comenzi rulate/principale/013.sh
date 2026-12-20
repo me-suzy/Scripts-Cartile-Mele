@@ -1,0 +1,2 @@
+# 2026-11-21T02:07:03 | Check progress of batches 1-10
+cd "/c/Users/necul/AppData/Local/Temp/claude/571f1e1e614cb40e/af976ad3-0c56-414d-a9e1-130b568ce10c/scratchpad/corr" && for i in 001 002 003 004 005 006 007 008 009 010; do n=$(python -c "import json;print(len(json.load(open('batches/batch_$i.json',encoding='utf-8'))))"); d=$(ls corrections/batch_$i 2>/dev/null | wc -l); echo "batch_$i $d/$n"; done; ls "/e/Carte/BB/17 - Site Leadership/backup_en_inainte_de_corectura" | wc -l

@@ -1,0 +1,2 @@
+# 2026-12-04T00:27:52 | Log remaining fact checks
+cd "/e/Carte/BB/17 - Site Leadership/alte/corectura_pipeline" && printf '%s\n' "- FAPTE: glasul-stapanitor-al-celor-vii R3 'Mike Hassel' (unconfirmed name)" "- FAPTE: profunzimea-unei-intelegeri-superioare R18 'Cardinalul de Talleyrand' (Talleyrand was bishop, not cardinal; inside quote)" "- NOTE: principiul-deja-vu R12 'dublate de' (dublat?) ambiguous" >> de_verificat.md; tail -3 de_verificat.md

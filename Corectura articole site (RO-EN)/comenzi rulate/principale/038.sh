@@ -1,0 +1,2 @@
+# 2026-11-25T20:11:50 | Show valuri context in RO body and EN equivalents
+cd "/e/Carte/BB/17 - Site Leadership/Principal"; awk '/<!-- SASA-1 -->/,/<!-- SASA-2 -->/' ro/frumoasa-necunoscuta-isi-ascunde-tainele-sub-sapte-valuri.html | grep -o ".\{0,200\}[vV][aă]l\(uri\|urile\).\{0,120\}"; echo ---; awk '/<!-- SASA-1 -->/,/<!-- SASA-2 -->/' en/the-beautiful-unknown-woman-hides-her-secrets-under-seven-waves.html | grep -io ".\{0,200\}\(veils\|waves\).\{0,80\}"

@@ -1,0 +1,2 @@
+# 2026-12-04T00:22:10 | Index new memory
+M="/c/Users/necul/.claude/projects/E--Carte-BB-17---Site-Leadership-alte-Ionel-Balauta-Aryeht-Task-1---Traduce-tot-site-ul-Doar-Google-Web-Andreea-Meditatii-2023-Schimba-numerele-HTML-categorii-in-Principal-2022/memory/MEMORY.md"; echo "- [Decide typo vs invented word](decide-typo-vs-invented-word.md) — near-real Romanian word = typo, fix it; don't defer decidable cases" >> "$M"

@@ -1,0 +1,37 @@
+# De facut / de verificat la final
+- the-special-flexibility-of-the-montage-construction.html: EN e alt text decat RO (Zedekiah vs Eisenstein/Vertov) -> de tradus din nou din RO
+- tagcheck: aliniere clase <p> EN dupa RO (ex. sub-rosa.html) + taguri ratacite
+- reordonari paragrafe: in-the-defense-of-the-accused, the-general-indicator-of-performance, see-you-soon-myself, qualities-of-a-leader-inspiration, the-providers-of-placebo-solutions (motto), burning-in-the-skies, a-breach-in-the-impenetrable-wall-of-man, a-new-attempt-at-defining-leadership, additions-III
+- qualities-of-a-leader-the-ego-s-penetration-force.html: lipseste paragraful final R18
+- uniformizare edituri in note EN (Youth/Tineretului Publishing House -> Editura Tineretului)
+- RO fara diacritice: legea-aspra-a-batranilor, legea-increderii-limitate, legea-adapostului-sigur, legea-revelatoare-a-magicianului-II (+ detectie automata)
+- sweep termeni inventati/insertii straine EN vs RO pentru loturile 1-91
+- trecere doar-RO loturile vechi 1-72
+- looking-for-the-summer-II.html: E2 erori in jurul versurilor (manual)
+- maturity-is-the-way-out-of-childish-delusions.html: prefix "Leadership:" in plus in EN
+- INTREBARI AUTOR (neverificabile): adaosuri-IV titlu taiat; oglinda-leadershipului "ceea ce te reprezinți"; statuia R7 "filmează într-un domn"; stigmatul-II "în mod reperativ"; tremurul-sufletului R13 fragment
+- FAPTE de corectat (verificabile): sublimul-maiestriei RO - Arhimede "a intuit legea atractiei universale" (gresit); stiinta-superioara RO - Atalanta "zeita" (e eroina); Clarice art. "Stephen Jones" (Stephen King?); traiectoria-unei-minti-ratacitoare - naratorul din "Piranesi" (Susanna Clarke) nu e arhitectul G.B. Piranesi
+- FAPTE: suveranitatea-launtricului-II R16 citat Kafka atribuit unui personaj din "Procesul" (probabil din Jurnal) - de verificat web
+- META: unele greseli RO (ex. "trebuiesc" in sunetul-muzicii) apar si in meta/description din <head> - de verificat la final
+- FAPTE: the-visual-of-a-ti-aspetto-qui-production / RO vizualul: citat Vlahuta schimbat "i l-a incredintat lui Dumnezeu" -> "i l-a incredintat Dumnezeu" NEVERIFICAT - de verificat pe sursa; citat C. Mille "muschi de crita"; Foch "eroul de la Verdun" (de fapt Petain)
+- RETRADUCERE citate domeniu public sarite: to-see-what-really-matters-when-others-are-blind (Creanga, Harap Alb E1-E23), tombstone E1-E4 (Dumas), time-spent-in-the-shadows E1-E3 (Hugo), towards-his-new-night E8 (Dumas); to-truly-rule E5 eroare ('cities North of Udji')
+- citate sarite cu erori: turn-towards-me... E14 (Fowles 'By no means are they necessary fictions'), under-suspicion E1 ('I could couldn't'), two-lives-and-death-in-god-s-notice E1-E4 (Dumas, PD -> retradus), they-loved-each-other... E1-E4 (Hugo PD), they-stop-where-they-want-to-stop E1-E5 (Dumas PD)
+- RO titlu/meta: ganduri-care-cer-concentrare-mintii 'concentrare minții' -> 'concentrarea minții' (si in <title>/meta)
+- FAPTE: calator-spre-infinit (traveller-towards-infinity): Nansen 'pana la 70 ani' (a murit la 68), 'ambasador in Anglia', 'sa traverseze Polul Nord' - de verificat/corectat RO+EN
+- where-mathematics-twinned-with-beauty: EN E4 'Harmonics of work'->'Harmonices Mundi', E13 'He gave his hand to Gauss' garbled; pe-unde-nu-trecea RO R2: sters fragment rest 'Norocul chior al unui destin smuls dintr-un imaginar care' (verifica)
+- FAPTE: Dumas 'Mana providentei' 1993 - editura difera (Vestala vs Alutus) in iti-fagaduiesc vs va-voi-lasa; La Fontaine 'prozatorul' (era poet/fabulist)
+- FAPTE: worthless-leadership-in-romania / leadershipul-de-doi-bani R6: Shams al-Dawla numit 'vizir' (el era emir, Avicenna vizir)
+- FAPTE: o-lucrare-de-doctorat (RO): Avicenna 'acum aproape un mileniu si jumatate' (de fapt ~1000 ani)
+- FAPTE: arta-intre-viata-si-moarte - citat 'Timpurile si-au iesit din tatani' atribuit 'eroului lui James Joyce' (e Hamlet, Shakespeare); arta-cuprinsa-in-orizontul-pierdut - Luchian 'wildlife'?
+- REVERT: unele loturi O (O001, O017 ...) au scos spatiul dinainte de '!'/'?' (stilul autorului) - de refacut din ro_fixes.log
+- FAPTE: jocul-celor-doua-cuvinte (RO+EN) voturi electorale 2008: 338 vs 163 (final 365 vs 173)
+- citat Blaga totul-este-in-ochiul: 'sunt numai țină și rană' -> probabil 'tină' (de verificat)
+- FAPTE (O029): priveste-adanc-provocarea 'dealurile Marzesti' (Marasesti?); priveste-mi-ochii-in-oglinda 'romanul lui Michel Foucault' (e eseu); maktub Dionysios din Phocaea vs Alexandru Macedon (date)
+- FAPTE: renuntare-dincolo-de-creatie: scrisori 28 dec 1931 si 27 ian 1932 'numai patru luni' (e o luna)
+- FAPTE: citat Waltari Etruscul 'Aruns din Tarquinia' (personaj neconfirmat) - O034
+- FAPTE: triunghiul-abstract - Bastian vs Atreyu (Povestea fara sfarsit, cele trei porti)
+- FAPTE: secunda-neagra: 'Bottger' -> Böttger, 'Frederick Augustus' (August al II-lea)
+- FAPTE: continutul-leadershipului 'Printul de Episuoy' (Espinoy?); formula-de-continuitate 'Ioan Romosan' (Petru Romosan?)
+- FAPTE: glasul-stapanitor-al-celor-vii R3 'Mike Hassel' (unconfirmed name)
+- FAPTE: profunzimea-unei-intelegeri-superioare R18 'Cardinalul de Talleyrand' (Talleyrand was bishop, not cardinal; inside quote)
+- NOTE: principiul-deja-vu R12 'dublate de' (dublat?) ambiguous
