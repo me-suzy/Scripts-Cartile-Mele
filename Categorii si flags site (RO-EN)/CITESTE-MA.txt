@@ -1,0 +1,19 @@
+SCRIPTURILE PENTRU CATEGORII, FLAGS SI COMPARATIA RO-EN
+(scripturile cu doua variante au una pentru RO si una pentru EN)
+
+1. Schimba Numere categorii...      actualizeaza numarul de articole al categoriilor
+2. Verifica ... schimbate           verifica daca numerele au fost toate schimbate
+3. replace numere CATEGORII...      copiaza numerele categoriilor din index.html
+4. gaseste-html-care-lipsesc...     pagini din folder care lipsesc din categorii
+5. gaseste-html-care-se gasesc...   pagini din categorii care nu exista in folder
+6. compara-html...                  compara folderul Principal cu Principal 2022
+
+verifica_categorii*.py                   verifica daca fiecare categorie are toate articolele ei
+verifica_categorii_si_completeaza_*.py   la fel, si completeaza ce lipseste, dupa confirmare
+sorteaza fisiere categorii...            ordoneaza articolele din categorii descrescator, dupa data
+                                         (modifica direct fisierele, fara copii .bak)
+gaseste-diferente-flags-ro-en*.py        cauta diferente intre legaturile (flags) RO si EN
+BUN - compara_taguri...                  compara tagurile RO cu EN si arata liniile lipsa
+Verificari suplimentare\                 verificari pentru un singur fisier HTML
+
+Necesar: Windows, Python 3. Caile sunt scrise la inceputul fiecarui script.
