@@ -1,0 +1,23 @@
+﻿SCRIPTURILE FOLOSITE LA CELE PATRU CARTI
+(b10 = Magia maiestriei, b11 = Performanta in conducere, b13 = Leadership Puzzle, b20 = Atingerea maestrului)
+
+REFA-CARTILE.ps1  porneste tot procesul; scrie in subfolderul "rezultat"
+
+build.py   scriptul principal: coperta, copyright, cuprins, legaturi, capitole, numere de pagina
+fin2.py    ruleaza build.py, deschide rezultatul in Word, ia paginile reale, exporta PDF
+cal.py     cauta casetele care ies din pagina
+check.py   verifica titluri, pagini, legaturi, text pierdut
+mask.py    cauta dreptunghiuri albe care acopera text (python mask.py b10_n.pdf)
+sheet.py   planse cu mai multe pagini, pentru verificare vizuala
+dump.py    caile catre fisierele cartilor + listarea structurii (il folosesc si celelalte)
+lay.py     listeaza titlurile gasite in listarile lui dump.py
+pdf.py     exporta originalele in PDF
+b10/b11/b13/b20.json   distantele si paginile calculate pentru fiecare carte
+front*.png, cover*.jpg coperti decupate din fisierele de tipar
+
+versiuni intermediare\  variante inlocuite de fin2.py, pastrate ca istoric
+comenzi rulate\         comenzile rulate, in ordine (.ps1 = PowerShell, .sh = Git Bash);
+                        sunt istoric: folosesc un folder temporar si nu trebuie rulate din nou
+
+Necesar: Windows, Microsoft Word, Python cu python-docx, lxml, pywin32, PyMuPDF, Pillow.
+Daca muti cartile, schimba caile din dump.py (variabila B).

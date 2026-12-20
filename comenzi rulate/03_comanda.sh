@@ -1,0 +1,1 @@
+cd "$LOCALAPPDATA/Temp/claude/s/078300859419/scratchpad"; sed -n '215,275p' ref.txt | cut -c1-200; cat prev.txt | head -5 | cut -c1-300; for k in b20 b10 b11 b13; do echo "=== $k"; head -c 7500 $k.txt; done
