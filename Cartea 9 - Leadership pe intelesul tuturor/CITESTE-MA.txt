@@ -1,0 +1,23 @@
+﻿CARTEA 9 - LEADERSHIP PE INTELESUL TUTUROR
+Scripturile folosite pentru cuprinsul nou, design, legaturi interne si numere de pagina.
+
+REFA-CARTEA-9.ps1  porneste tot procesul; scrie in subfolderul "rezultat"
+
+conv9.py    pasul 1: face din FINAL.docx (document Word vechi, cu parola) copia de lucru b9_orig.docx;
+            iti cere parola la rulare (n-o pastreaza); se sare daca b9_orig.docx exista deja in "rezultat"
+build9.py   scriptul principal: coperta, pagina de titlu, copyright, cuprins, legaturi interne,
+            design capitole si parti, numere de pagina; scoate legaturile vechi din cuprins
+fin9.py     ruleaza build9.py, pagineaza in Word, aliniaza inceputul textului pe paginile
+            de capitol, scrie paginile reale in cuprins, exporta PDF
+check9.py   verifica titlurile si paginile din cuprins, legaturile, numerele de pagina,
+            paginile goale, subtitlurile ramase singure jos si textul pierdut
+sheet.py    planse cu mai multe pagini, pentru verificare vizuala
+b9.json     distantele si paginile calculate
+cover9.jpg  coperta decupata din "Coperta Leadership - 10 decembrie 2007 (Part 1) BUN.png"
+            (build9.py o reface din PNG daca lipseste)
+
+comenzi rulate\  comenzile rulate pentru aceasta carte, in ordine (.sh = Git Bash);
+                 sunt istoric: folosesc un folder temporar si nu trebuie rulate din nou
+
+Necesar: Windows, Microsoft Word, Python cu python-docx, lxml, pywin32, PyMuPDF, Pillow.
+Daca muti cartea, schimba caile din conv9.py (CARTE) si build9.py (COVER_PNG).

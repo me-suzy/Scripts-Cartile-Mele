@@ -1,0 +1,2 @@
+export PYTHONIOENCODING=utf8; cd "$LOCALAPPDATA/Temp/claude/s/078300859419/scratchpad/b9"; V=$(ls -d "$APPDATA"/Claude/local-agent-mode-sessions/skills-plugin/*/*/skills/docx/scripts/office/validate.py | head -1); python "$V" b9_n.docx --original b9_orig.docx 2>&1 | tail -5
+B="/e/Carte/BB/++++carti scrise de bebe/GATA - 9 - Leadership - Pe intelesul tuturor - 1 Martie 2009"; ls "$B" | grep -i "CARTE FINALA"; md5sum "$B/FINAL.docx" final.doc "$B/Fantanaru, Neculai - Leadership pe intelesul tuturor (carte).pdf" orig.pdf
